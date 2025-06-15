@@ -39,5 +39,5 @@ Netcat: nc saturn.picoctf.net 52279: accesses a checker program on the saturn.pi
     * -t [option]: Print the offset within the file before each string. Specify ‘o’ to display the result in octal, ‘x’ for hexadecimal, or ‘d’ for decimal 
 * openssl aes256 –salt –in [file_name] -out [filename] -k [key] 
     * -d: decode
-    * apparently this is deprecated. The better way would be to use -iter or -pk[something]
-    * However, if it was originally encoded this way, it will need to be decoded this way?
+    * apparently this is deprecated. The better way would be to use -iter or -pbkdf2
+    * However, it does need to be decoded with the same specifications that were used to encode it
